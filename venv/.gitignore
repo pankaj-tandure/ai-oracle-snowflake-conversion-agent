@@ -1,12 +1,20 @@
 # Created by venv; see https://docs.python.org/3/library/venv.html
-# Secrets
+# Environment variables & secrets
 .env
+.env.*
+!.env.example
 
 # Python
 __pycache__/
 *.py[cod]
-venv/
+*$py.class
+*.so
+
+# Virtual environments
 .venv/
+venv/
+env/
+ENV/
 
 # Logs & Databases
 *.log
@@ -16,4 +24,18 @@ venv/
 .DS_Store
 .vscode/
 .idea/
+
+# Unit test / coverage / linter caches
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
